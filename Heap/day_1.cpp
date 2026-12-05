@@ -10,7 +10,7 @@ push element in heap by push_back() fuction
   so heap.push(.begin(),.end())
 
   // using pop_heap() function to move the largest element
-  // to the end
+  // to the end of the line
 
   // actually removing the element from the heap using
     // pop_back()
@@ -63,14 +63,10 @@ h.pop_back();
 cout<<endl;
 print(h);
 
-
- vector<int>heap = {2,3,4,1,0};
+vector<int>heap = {2,3,4,1,0};
 make_heap(heap.begin(),heap.end());
 
 cout<<"Maximum element in heap will be "<<heap.front()<<endl;
 */
-
-
-
     return 0;
 }
