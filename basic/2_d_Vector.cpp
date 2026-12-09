@@ -18,9 +18,6 @@ for(int i =0; i<v.size();i++)
     }cout<<endl;
 }
 
-
-
-
 // Coloumns
 int num_col = 3;
 
@@ -67,6 +64,5 @@ for(int i =0; i<v.size();i++)
 */
 
 // Iterators for 2D vectors
-
     return 0;
 }
