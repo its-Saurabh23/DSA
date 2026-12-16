@@ -5,11 +5,9 @@ bool isSubsetSum(vector<int>&arr,int n,int sum){
       if(sum == 0){
          return true;
      }
-     
      if(n == 0){
          return false;
-     }
-
+     }
      if(sum<arr[n-1]){
         return isSubsetSum(arr,n-1,sum); 
      }
@@ -36,9 +34,7 @@ void minimumDiff(vector<int>&arr){
 }
 
 int main(){
-
-    std::vector<int>arr={1, 6, 11, 5};
-    
+    std::vector<int>arr={1, 6, 11, 5};
     minimumDiff(arr);
     return 0;
 }
