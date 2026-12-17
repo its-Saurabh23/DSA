@@ -3,7 +3,6 @@ public:
     void twoSum(vector<int>&nums,int start,int end,int target,vector<vector<int>>&result){
        
        while(start<end){
-
        int sum  = nums[start] + nums[end];
        
        if(sum>target){
