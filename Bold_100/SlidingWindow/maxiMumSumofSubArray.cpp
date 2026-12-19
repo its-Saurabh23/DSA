@@ -8,8 +8,7 @@
          windowSum += arr[i];
      }
      
-     int maxiSum = 0;
-     
+     int maxiSum = 0;
      for(int i = k; i<arr.size(); i++){
         windowSum += arr[i];
         windowSum -= arr[i-k];
@@ -21,8 +20,7 @@
  }
  
  int main(){
-     
-    vector<int>arr={2, 1, 5, 1, 3, 2};
+     vector<int>arr={2, 1, 5, 1, 3, 2};
     int k = 3; // fixed size window
     int result = maxiMumSumOfSubArray(arr,k);
      std::cout << result << std::endl;
@@ -31,7 +29,7 @@
 
  /**********************************************
 
-*******************************************************************************/
+****************************************************************************l**/
 #include <bits/stdc++.h>
 using namespace std;
 
