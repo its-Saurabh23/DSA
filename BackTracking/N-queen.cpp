@@ -1,11 +1,11 @@
 class Solution {
 public:
-
 bool isSafe(int row,int col,vector<string>&board,int n){
     int x = row;
     int y = col;
 
     // checking for same row 
+
     while(y>=0){
         if(board[x][y] == 'Q'){
             return false;
