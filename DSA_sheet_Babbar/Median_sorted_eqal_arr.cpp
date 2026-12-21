@@ -1,6 +1,6 @@
 
 // First approach
-//  Time Complexity wiil be O(N*N)
+//  Time Complexity will be O(N*N)
 //  size of array is equal
  
 #include<iostream>
@@ -60,7 +60,6 @@ int  MedianOfArray(int arr1[],int arr2[],int e,int s){
     return (m1+m2)/2;
     
 }
-
 
 int main(){
 
