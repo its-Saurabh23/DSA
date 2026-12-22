@@ -22,4 +22,4 @@ public:
     }
 };
 
-// O(nlong(n)) => T.C.
+// O(nlong(n)) = T.C.
