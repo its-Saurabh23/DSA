@@ -20,7 +20,6 @@ int solve(vector<int>&nums,int n){
     return max(incl,excl);
 }
 int maximumNonAdjacentSum(vector<int> &nums){
-     
     int n = nums.size();
     int ans = solve(nums,n-1);
      return ans;
@@ -29,7 +28,6 @@ int maximumNonAdjacentSum(vector<int> &nums){
 // With memoisatoin
 
 // Also giving TLE 
-
 int solve2(vector<int>&nums,int n,vector<int>&dp){
     // base case
        if(n<0){
@@ -42,7 +40,7 @@ int solve2(vector<int>&nums,int n,vector<int>&dp){
          return dp[n];
      }
         
-    //    recursive call;
+    //  recursive call;
     int incl = solve(nums,n-2) + nums[n]; 
     int excl = solve(nums,n-1) + 0;
     
@@ -80,7 +78,7 @@ int solve2(vector<int>&nums,int n,vector<int>&dp){
          return dp[n];
      }
         
-    //    recursive call;
+    //recursive call;
     int incl = solve(nums,n-2) + nums[n]; 
     int excl = solve(nums,n-1) + 0;
     
@@ -90,7 +88,7 @@ int solve2(vector<int>&nums,int n,vector<int>&dp){
 }
 
 
-// space optimasation  O(1) ,O(n);
+// space optimasation  O(1), O(n);
 int solve4(vector<int>&nums){
     // with space optimisation
     
