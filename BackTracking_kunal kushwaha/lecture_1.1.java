@@ -1,6 +1,7 @@
 import java.util.ArrayList;
 import java.io.*;
 import java.util.*;
+
 public class Main
 {
 	public static void main(String[] args) {
@@ -12,7 +13,6 @@ public class Main
     };
 
     //  allPath("",board,0,0);
-
     int [][] path = new int[board.length][board[0].length];
     
        allPathPrint("",board,0,0,path,1);
@@ -90,7 +90,5 @@ public static void allPathPrint(String p, boolean[][]maze,int r,int c,int path[]
     maze[r][c] = true;
     path[r][c] = 0; 
 }
-
-
 	
 }
