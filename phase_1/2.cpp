@@ -127,6 +127,7 @@ int main(){
 // int sum = 0;
 // int n,i=1;
 // cin>>n;
+
 // while (i <= n)
 // {
 //     sum =sum +i;
@@ -143,7 +144,7 @@ int main(){
 
 // while (i<=n)
 // {
-//     if (i%2==0)
+//     if (i%2 == 0)
 //     {
 //         EvenSum = EvenSum+ i;
 //     }
