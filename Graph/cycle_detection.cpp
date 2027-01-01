@@ -61,4 +61,4 @@ unordered_map<int,list<int>>adj;
     return "No";
 }
 
-// Linear Time complexity
+// Linear Time complexity  O(n)
